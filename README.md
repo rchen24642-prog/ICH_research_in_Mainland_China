@@ -20,7 +20,7 @@ The package includes **7 CSV tables and 4 PNG figures** in `output/`. The invent
 
 ## How to run
 
-Extract the entire folder and keep `code/`, `input/` and `output/` together. From the `MSDA7005_G10` folder, run these commands in Terminal with Python 3 installed.
+Extract the entire folder and keep `code/`, `input/` and `output/` together. From the `MSDA7005_G10` folder, run these commands in Terminal with Python 3 installed(for macOS).
 
 ```bash
 python3 -m pip install pandas matplotlib scipy statsmodels
