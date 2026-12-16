@@ -1,1 +1,0 @@
-# ICH_research_in_Mainland_China
